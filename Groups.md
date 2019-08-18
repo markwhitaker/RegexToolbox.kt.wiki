@@ -53,7 +53,7 @@ We can then extract the first name from a successful match like this:
 val firstName = regex.find(inputString)?.groupValues[1]
 ````
 
-Note that `groupValues()` is indexed from 1, not 0. For reasons documented elsewhere, `groupValues(0)` will return the whole matched string.
+Note that `groupValues` is indexed from 1, not 0. For reasons documented elsewhere, `groupValues[0]` will return the whole matched string.
 
 ### Named groups
 
