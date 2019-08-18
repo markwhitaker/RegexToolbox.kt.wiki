@@ -6,7 +6,7 @@
 
 ## Overview
 
-The core class of _RegexToolbox.Java_ is `RegexBuilder`. `RegexBuilder` makes it easy to build complicated regular expressions in a way that's more readable to Java developers.
+The core class of _RegexToolbox.kt_ is `RegexBuilder`. `RegexBuilder` makes it easy to build complicated regular expressions in a way that's more readable to Kotlin developers.
 
 For example, say we want to use a regular expression to match people's names in a text file. We'll define a person's name as two words next to each other, both beginning with a capital letter. Here's how we might do it without using `RegexBuilder`:
 

@@ -12,7 +12,7 @@
 Groups are used in a regex for one (or both) of two purposes:
 
  1. To group a number of [elements](Elements) together so a [quantifier](Quantifiers) can be applied to the whole group.
- 2. To "remember" part of the text matched by the regex so we can extract it later using the `group()` method of the `java.util.regex.Matcher` class.
+ 2. To "remember" part of the text matched by the regex so we can extract it later using the `groups` and `groupValues` properties of the `kotlin.text.MatchResult` class.
 
 ## Grouping elements for quantifiers
 
