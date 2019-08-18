@@ -1,1 +1,1 @@
-[ ![Download](https://api.bintray.com/packages/markwhitaker/Maven/RegexToolbox.kt/images/download.svg) ](https://bintray.com/markwhitaker/Maven/RegexToolbox.kt/_latestVersion)
+[![Download](https://api.bintray.com/packages/markwhitaker/Maven/regextoolbox-kotlin/images/download.svg) ](https://bintray.com/markwhitaker/Maven/regextoolbox-kotlin/_latestVersion)
