@@ -14,6 +14,12 @@ For example, say we want to use a regular expression to match people's names in 
 val regex = Regex("\\w[A-Z][a-z]+\\s+[A-Z][a-z]+\\w")
 ````
 
+Or using a raw string:
+
+````kotlin
+val regex = Regex("""\w[A-Z][a-z]+\s+[A-Z][a-z]+\w""")
+````
+
 That's a pretty simple regular expression, but unless you're familiar with the syntax it can still look confusing and be difficult to read, understand and maintain. Here it is again with `RegexBuilder`:
 
 ````kotlin
