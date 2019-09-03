@@ -10,14 +10,10 @@
 Elements are the building blocks that make up a regex. Building a regex with `RegexBuilder` broadly consists of the following:
 
 ````kotlin
-val regex: Regex = RegexBuilder()
-
-    // add elements here
-
-    .buildRegex()
+val regex = regex {
+    // call element methods here
+}
 ````
-
-All the element methods return a reference to the `RegexBuilder` object, so they can be called in a fluent chained style.
 
 With the exception of the anchor methods, all the methods below take an optional `RegexQuantifier` parameter which is used to define how many instances of the element should be matched. Without a quantifier parameter, each method matches the element exactly once. Read more about quantifiers in [Quantifiers](Quantifiers).
 
