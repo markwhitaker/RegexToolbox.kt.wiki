@@ -7,7 +7,7 @@
 
 ## Overview
 
-Elements are the building blocks that make up a regex. Building a regex with `RegexBuilder` broadly consists of the following:
+Elements are the building blocks that make up a regex. Building a regex with `regex` consists of the following:
 
 ```kotlin
 val regex = regex {
