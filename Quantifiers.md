@@ -40,10 +40,10 @@ Quantifiers can be passed into any element-matching method, or to any of the [gr
 |`ZeroOrOne`|Either zero or one occurrence of the element or group|`?`|
 |`ZeroOrMore`|Any number of occurrences of the element or group, including none at all|`*`|
 |`OneOrMore`|At least one occurrence of the element or group, but no maximum|`+`|
-|`Exactly(times: Int)`|Exactly the specified number of occurrences of the element or group.|`{`_x_`}`|
-|`AtLeast(minimum: Int)`|At least the specified minimum number of occurrences of the element or group.|`{`_x_`,}`|
-|`NoMoreThan(maximum: Int)`|No more than the specified maximum number of occurrences of the element or group.|`{0,`_x_`}`|
-|`Between(minimum: Int, maximum: Int)`|At least the specified minimum, and no more than the specified maximum, number of occurrences of the element or group.|`{`_x_`,`_y_`}`|
+|`Exactly(times: Int)`|Exactly the specified number of occurrences of the element or group.|`{x}`|
+|`AtLeast(minimum: Int)`|At least the specified minimum number of occurrences of the element or group.|`{x,}`|
+|`NoMoreThan(maximum: Int)`|No more than the specified maximum number of occurrences of the element or group.|`{0,x}`|
+|`Between(minimum: Int, maximum: Int)`|At least the specified minimum, and no more than the specified maximum, number of occurrences of the element or group.|`{x,y}`|
 
 ## Greedy vs lazy
 
