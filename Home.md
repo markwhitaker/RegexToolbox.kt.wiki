@@ -57,7 +57,7 @@ Some things you'll notice straight off the bat:
 
 ## Regex options
 
-Both `regex` and `RegexBuilder.buildRegex()` take an optional, variable array of `RegexOptions` as a paremeter. Supported values are:
+Both `regex` and `RegexBuilder.buildRegex()` take an optional, variable array of `RegexOptions` as a parameter. Supported values are:
 
 |Value|Description|
 |:---|:---|
