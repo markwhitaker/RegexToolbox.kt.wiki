@@ -11,7 +11,7 @@ The core of _RegexToolbox.kt_ is the `regex` builder function and the `RegexBuil
 Let's see an example. Say we want to use a regular expression to match people's names in a text file. We'll define a person's name as two words next to each other, both beginning with a capital letter. Here's how we might do it without using RegexToolbox.kt:
 
 ```kotlin
-val regex = Regex("\\w[A-Z][a-z]+\\s+[A-Z][a-z]+\\w")
+val regex = Regex("\\b[A-Z][a-z]+\\s+[A-Z][a-z]+\\b")
 ```
 
 Or using a raw string:
